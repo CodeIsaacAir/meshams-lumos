@@ -81,4 +81,4 @@ Ready to modernize your property with QR smart switches?
 Corporate Office: 460A, JMD Megapolis, Sector 48, Gurugram  
 
 Support: +91-99450 62063 (WhatsApp)  
-[sales@meshams.com](mailto:sales@meshams.com) | [www.meshams.com](https://www.meshams.com)
+[sales@meshams.com](mailto:code@isaacair.com) | [www.meshams.com](https://www.meshams.com)
